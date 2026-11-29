@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wash" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#b8a1d4" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#d7c6e7" stop-opacity="0"/>
+    </linearGradient>
+    <path id="crest" d="M0 77C120 77 165 132 288 132S500 45 641 45 829 108 965 108 1080 77 1200 77"/>
+  </defs>
+  <path fill="url(#wash)" d="M0 77C120 77 165 132 288 132S500 45 641 45 829 108 965 108 1080 77 1200 77V250H0Z"/>
+  <g fill="none" stroke="#a58cbe" stroke-width="1">
+    <use href="#crest" opacity=".48"/><use href="#crest" y="5" opacity=".24"/>
+    <use href="#crest" y="13" opacity=".16"/><use href="#crest" y="24" opacity=".09"/>
+  </g>
+</svg>

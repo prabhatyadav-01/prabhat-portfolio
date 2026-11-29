@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="mark-title">
+  <title id="mark-title">Prabhat’s circuit blossom</title>
+  <defs>
+    <linearGradient id="petals" x1=".85" y1="0" x2=".25" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#dd9caa"/>
+      <stop offset=".5" stop-color="#a877aa"/>
+      <stop offset="1" stop-color="#69467c"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#petals)" d="M24 2C32 0 36 7 33 15c7-4 14-1 14 6 1 7-5 10-12 10 6 5 5 12-1 15-6 3-11-2-13-8-2 7-10 9-15 4-5-5-2-11 4-15C3 28-1 22 2 16c3-6 10-6 16-1-3-6-1-11 6-13Z"/>
+  <g fill="none" stroke="#fff8ef" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M17 37v-6l9-8v-9m-4 13 5 2 7-5"/>
+  </g>
+  <circle cx="26" cy="13" r="3" fill="#ffdbad"/>
+  <circle cx="35" cy="23" r="2.5" fill="#fff2db"/>
+</svg>

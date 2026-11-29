@@ -1,0 +1,1 @@
+SmartQueue landing page with a hospital token and the current counter.

@@ -1,0 +1,6 @@
+.story-tabs { display:flex; flex-wrap:wrap; gap:.35rem 1rem; border-bottom:1px solid #d9cfdf; margin-bottom:1.5rem }
+.story-tabs button { background:transparent; color:inherit; font:inherit; padding:.65rem 0; border:0; border-bottom:2px solid transparent; cursor:pointer }
+.story-tabs button[aria-selected=true] { color:#5f3788; border-color:currentColor; font-weight:700 }
+.story-copy figure { margin:1rem 0 }
+.story-copy img,.story-copy video { width:100%; height:auto; max-height:70vh; object-fit:contain }
+.story-art img { width:100%; height:auto; max-height:65vh; object-fit:contain }

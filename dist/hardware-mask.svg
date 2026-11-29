@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 203">
+  <defs><filter id="soft"><feGaussianBlur stdDeviation="1.1"/></filter></defs>
+  <!-- Keep the boards crisp while letting the garden show through the studio backdrop. -->
+  <ellipse cx="255" cy="71" rx="57" ry="56" fill="white" opacity=".54"/>
+  <g fill="white" stroke="white" stroke-width="2" stroke-linejoin="round" filter="url(#soft)">
+    <path d="M166 90 177 87 176 80 277 55 281 62 301 137 292 143 191 165 187 160 185 150 183 141 184 134 179 121 173 120Z"/>
+    <path d="M293 78 317 15 351 22 354 29 331 93Z"/>
+    <path d="M302 106 356 106 354 140 342 141 341 151 329 150 329 141 300 139Z"/>
+    <path d="M284 151 315 153 310 179 280 176Z"/>
+  </g>
+  <ellipse cx="245" cy="170" rx="74" ry="6" fill="white" opacity=".26" filter="url(#soft)"/>
+</svg>

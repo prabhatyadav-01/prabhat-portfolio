@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wash" x2="0" y2="1">
+      <stop stop-color="#f1bf9e" stop-opacity=".68"/><stop offset="1" stop-color="#f8e8b9" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#wash)" d="M0 95C120 95 174 42 315 42S535 146 682 146 888 59 1009 59 1100 95 1200 95V250H0Z"/>
+  <path fill="none" stroke="#d79c7e" opacity=".38" d="M0 95C120 95 174 42 315 42S535 146 682 146 888 59 1009 59 1100 95 1200 95"/>
+</svg>
